@@ -1,0 +1,631 @@
+###############################################################################
+#
+# IAR ELF Linker V9.20.4.327/W64 for ARM                  20/Feb/2026  09:07:29
+# Copyright 2007-2022 IAR Systems AB.
+#
+#    Output file  =
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Exe\oled_ssd1309.out
+#    Map file     =
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\List\oled_ssd1309.map
+#    Command line =
+#        -f
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Exe\oled_ssd1309.out.rsp
+#        (C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\App\button_app_task.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\USER\Drive\button_drv\button_drv.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Application\User\Core\main.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\USER\App\oled_app_bringup.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\USER\App\oled_app_core.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\USER\App\oled_app_text_task.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\App\oled_app_ui.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\USER\App\oled_framebuf.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\Drive\oled_ssd1309\oled_ssd1309.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\App\oled_text5x7.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Application\EWARM\startup_stm32l073xx.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_cortex.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_dma.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_exti.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_flash.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_flash_ex.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_flash_ramfunc.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_gpio.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_i2c.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_i2c_ex.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Application\User\Core\stm32l0xx_hal_msp.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_pwr.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_pwr_ex.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_rcc.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_rcc_ex.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_uart.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver\stm32l0xx_hal_uart_ex.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Application\User\Core\stm32l0xx_it.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\CMSIS\system_stm32l0xx.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\Drive\User_HAL\User_HAL_Drv.o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\User_Main.o
+#        --no_out_extension -o
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Exe\oled_ssd1309.out
+#        --redirect _Printf=_PrintfFullNoMb --redirect _Scanf=_ScanfFullNoMb
+#        --map
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\List\oled_ssd1309.map
+#        --config
+#        C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM/stm32l073xx_flash.icf
+#        --semihosting --entry __iar_program_start --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x800'0000 { ro section .intvec };
+"P1":  place in [from 0x800'0000 to 0x802'ffff] { ro };
+define block CSTACK with size = 1K, alignment = 8 { };
+define block HEAP with size = 512, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'4fff] {
+          rw, block CSTACK, block HEAP };
+initialize by copy { rw };
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                        0xc0
+  .intvec            ro code   0x800'0000    0xc0  startup_stm32l073xx.o [1]
+                             - 0x800'00c0    0xc0
+
+"P1":                                      0x3e31
+  .text              ro code   0x800'00c0   0xffc  xprintffull_nomb.o [11]
+  .text              ro code   0x800'10bc    0x12  strchr.o [13]
+  .text              ro code   0x800'10ce    0x3e  packbits_init_single.o [13]
+  .text              ro code   0x800'110c    0x48  xfail_s.o [11]
+  .text              ro code   0x800'1154     0xe  strlen.o [13]
+  .rodata            const     0x800'1162     0x2  xlocale_c.o [11]
+  .text              ro code   0x800'1164    0x16  memchr.o [13]
+  .text              ro code   0x800'117a     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'117c    0x4e  ABImemcpy.o [13]
+  .text              ro code   0x800'11ca    0x2a  frexp.o [12]
+  .text              ro code   0x800'11f4    0x32  DblCmpLe.o [12]
+  .text              ro code   0x800'1226    0x32  DblCmpGe.o [12]
+  .text              ro code   0x800'1258    0x70  ldexp.o [12]
+  .text              ro code   0x800'12c8    0x52  DblToI32.o [12]
+  .text              ro code   0x800'131a     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'131c    0x34  IxxToDbl.o [12]
+  .text              ro code   0x800'1350   0x1a8  DblAddSub.o [12]
+  .text              ro code   0x800'14f8    0x5e  I32DivMod.o [13]
+  .text              ro code   0x800'1556    0xc2  DblDiv.o [12]
+  .text              ro code   0x800'1618   0x184  DblMul.o [12]
+  .text              ro code   0x800'179c     0xc  xlocale_c.o [11]
+  .text              ro code   0x800'17a8    0x7c  I64DivMod.o [13]
+  .text              ro code   0x800'1824     0xa  abort.o [11]
+  .text              ro code   0x800'182e     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'1830     0x2  IntDivZer.o [13]
+  .text              ro code   0x800'1832     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'1834     0x2  I64DivZer.o [13]
+  .text              ro code   0x800'1836     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'1838    0x14  exit.o [14]
+  .text              ro code   0x800'184c   0x700  stm32l0xx_hal_rcc.o [4]
+  .text              ro code   0x800'1f4c    0x44  stm32l0xx_hal.o [4]
+  .text              ro code   0x800'1f90     0xc  stm32l0xx_hal.o [4]
+  .text              ro code   0x800'1f9c    0x78  stm32l0xx_hal_cortex.o [4]
+  .text              ro code   0x800'2014   0x62c  stm32l0xx_hal_uart.o [4]
+  .text              ro code   0x800'2640    0xd4  stm32l0xx_hal_msp.o [2]
+  .text              ro code   0x800'2714    0x14  memset.o [13]
+  .text              ro code   0x800'2728   0x1d4  stm32l0xx_hal_gpio.o [4]
+  .text              ro code   0x800'28fc     0xc  ABImemset_small.o [13]
+  .text              ro code   0x800'2908   0x5b8  stm32l0xx_hal_i2c.o [4]
+  .text              ro code   0x800'2ec0   0x1f0  stm32l0xx_hal_rcc_ex.o [4]
+  .text              ro code   0x800'30b0   0x1d4  main.o [2]
+  .text              ro code   0x800'3284    0x28  stm32l0xx_hal.o [4]
+  .text              ro code   0x800'32ac    0x8c  stm32l0xx_hal_i2c_ex.o [4]
+  .text              ro code   0x800'3338    0xa0  User_Main.o [7]
+  .text              ro code   0x800'33d8    0x28  stm32l0xx_hal.o [4]
+  .text              ro code   0x800'3400    0x58  oled_app_core.o [5]
+  .text              ro code   0x800'3458    0x4c  snprintf.o [11]
+  .text              ro code   0x800'34a4    0xec  User_HAL_Drv.o [9]
+  .text              ro code   0x800'3590   0x114  oled_app_bringup.o [5]
+  .text              ro code   0x800'36a4    0x50  oled_app_text_task.o [5]
+  .text              ro code   0x800'36f4    0x90  button_app_task.o [8]
+  .text              ro code   0x800'3784   0x14c  oled_framebuf.o [5]
+  .text              ro code   0x800'38d0    0x20  oled_app_ui.o [8]
+  .text              ro code   0x800'38f0   0x198  oled_text5x7.o [8]
+  .text              ro code   0x800'3a88    0x9a  button_drv.o [6]
+  .text              ro code   0x800'3b22     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3b24   0x114  oled_ssd1309.o [10]
+  .text              ro code   0x800'3c38    0x22  strncpy_small.o [13]
+  .text              ro code   0x800'3c5a     0x2  startup_stm32l073xx.o [1]
+  .rodata            const     0x800'3c5c    0x6a  xprintffull_nomb.o [11]
+  .text              ro code   0x800'3cc6     0x2  startup_stm32l073xx.o [1]
+  .rodata            const     0x800'3cc8    0x48  User_Main.o [7]
+  .text              ro code   0x800'3d10    0x3c  zero_init3.o [13]
+  .text              ro code   0x800'3d4c    0x28  data_init.o [13]
+  .rodata            const     0x800'3d74    0x24  oled_app_bringup.o [5]
+  .iar.init_table    const     0x800'3d98    0x20  - Linker created -
+  .text              ro code   0x800'3db8    0x20  system_stm32l0xx.o [3]
+  .text              ro code   0x800'3dd8    0x1e  cmain.o [13]
+  .text              ro code   0x800'3df6     0x4  low_level_init.o [11]
+  .text              ro code   0x800'3dfa     0x8  exit.o [11]
+  .text              ro code   0x800'3e02     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e04     0xa  cexit.o [13]
+  .text              ro code   0x800'3e0e     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e10    0x1c  cstartup_M.o [13]
+  .text              ro code   0x800'3e2c    0x1c  xsnprout.o [11]
+  .text              ro code   0x800'3e48    0x10  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e58    0x10  stm32l0xx_hal.o [4]
+  .text              ro code   0x800'3e68    0x10  stm32l0xx_it.o [2]
+  .rodata            const     0x800'3e78     0x8  system_stm32l0xx.o [3]
+  .text              ro code   0x800'3e80     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e82     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e84     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e86     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e88     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e8a     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e8c     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e8e     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e90     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e92     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e94     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e96     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e98     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e9a     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e9c     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3e9e     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3ea0     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3ea2     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3ea4     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3ea6     0x2  startup_stm32l073xx.o [1]
+  .text              ro code   0x800'3ea8     0x2  startup_stm32l073xx.o [1]
+  .rodata            const     0x800'3eaa     0x1  xlocale_c.o [11]
+  .rodata            const     0x800'3eab     0x0  zero_init3.o [13]
+  .rodata            const     0x800'3eab     0x0  packbits_init_single.o [13]
+  Initializer bytes  const     0x800'3eab    0x46  <for P2-1>
+                             - 0x800'3ef1  0x3e31
+
+"P2", part 1 of 3:                           0x69
+  P2-1                        0x2000'0000    0x69  <Init block>
+    .data            inited   0x2000'0000    0x20  oled_app_ui.o [8]
+    .data            inited   0x2000'0020     0xc  stm32l0xx_hal.o [4]
+    .data            inited   0x2000'002c     0x4  system_stm32l0xx.o [3]
+    .data            inited   0x2000'0030    0x38  xlocale_c.o [11]
+    .data            inited   0x2000'0068     0x1  oled_ssd1309.o [10]
+                            - 0x2000'0069    0x69
+
+"P2", part 2 of 3:                          0x530
+  .bss               zero     0x2000'006c   0x400  oled_framebuf.o [5]
+  .bss               zero     0x2000'046c    0xdc  main.o [2]
+  .bss               zero     0x2000'0548    0x40  button_app_task.o [8]
+  .bss               zero     0x2000'0588     0x8  oled_app_text_task.o [5]
+  .bss               zero     0x2000'0590     0x5  oled_app_core.o [5]
+  .bss               zero     0x2000'0598     0x4  xfail_s.o [11]
+                            - 0x2000'059c   0x530
+
+"P2", part 3 of 3:                          0x400
+  CSTACK                      0x2000'05a0   0x400  <Block>
+    CSTACK           uninit   0x2000'05a0   0x400  <Block tail>
+                            - 0x2000'09a0   0x400
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+   0x800'3ef1   0x802'ffff  0x2'c10f
+  0x2000'0069  0x2000'006b       0x3
+  0x2000'059c  0x2000'059f       0x4
+  0x2000'09a0  0x2000'4fff    0x4660
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x530:
+          0x2000'006c  0x530
+
+Copy/packbits (__iar_packbits_init_single3)
+    1 source range, total size 0x46 (66% of destination):
+           0x800'3eab   0x46
+    1 destination range, total size 0x69:
+          0x2000'0000   0x69
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                  ro code  ro data  rw data
+    ------                  -------  -------  -------
+command line/config:
+    -------------------------------------------------
+    Total:
+
+C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Application\EWARM: [1]
+    startup_stm32l073xx.o       270
+    -------------------------------------------------
+    Total:                      270
+
+C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Application\User\Core: [2]
+    main.o                      468               220
+    stm32l0xx_hal_msp.o         212
+    stm32l0xx_it.o               16
+    -------------------------------------------------
+    Total:                      696               220
+
+C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\CMSIS: [3]
+    system_stm32l0xx.o           32       11        4
+    -------------------------------------------------
+    Total:                       32       11        4
+
+C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver: [4]
+    stm32l0xx_hal.o             176        8       12
+    stm32l0xx_hal_cortex.o      120
+    stm32l0xx_hal_gpio.o        468
+    stm32l0xx_hal_i2c.o       1'464
+    stm32l0xx_hal_i2c_ex.o      140
+    stm32l0xx_hal_rcc.o       1'792
+    stm32l0xx_hal_rcc_ex.o      496
+    stm32l0xx_hal_uart.o      1'580
+    -------------------------------------------------
+    Total:                    6'236        8       12
+
+C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\USER\App: [5]
+    oled_app_bringup.o          276       36
+    oled_app_core.o              88                 5
+    oled_app_text_task.o         80                 8
+    oled_framebuf.o             332             1'024
+    -------------------------------------------------
+    Total:                      776       36    1'037
+
+C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\USER\Drive\button_drv: [6]
+    button_drv.o                154
+    -------------------------------------------------
+    Total:                      154
+
+C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User: [7]
+    User_Main.o                 160       72
+    -------------------------------------------------
+    Total:                      160       72
+
+C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\App: [8]
+    button_app_task.o           144                64
+    oled_app_ui.o                32       21       32
+    oled_text5x7.o              408
+    -------------------------------------------------
+    Total:                      584       21       96
+
+C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\Drive\User_HAL: [9]
+    User_HAL_Drv.o              236
+    -------------------------------------------------
+    Total:                      236
+
+C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\Drive\oled_ssd1309: [10]
+    oled_ssd1309.o              276        1        1
+    -------------------------------------------------
+    Total:                      276        1        1
+
+dl6M_tlf.a: [11]
+    abort.o                      10
+    exit.o                        8
+    low_level_init.o              4
+    snprintf.o                   76
+    xfail_s.o                    72                 4
+    xlocale_c.o                  12       40       56
+    xprintffull_nomb.o        4'092      106
+    xsnprout.o                   28
+    -------------------------------------------------
+    Total:                    4'302      146       60
+
+m6M_tl.a: [12]
+    DblAddSub.o                 424
+    DblCmpGe.o                   50
+    DblCmpLe.o                   50
+    DblDiv.o                    194
+    DblMul.o                    388
+    DblToI32.o                   82
+    IxxToDbl.o                   52
+    frexp.o                      42
+    ldexp.o                     112
+    -------------------------------------------------
+    Total:                    1'394
+
+rt6M_tl.a: [13]
+    ABImemcpy.o                  78
+    ABImemset_small.o            12
+    I32DivMod.o                  94
+    I64DivMod.o                 124
+    I64DivZer.o                   2
+    IntDivZer.o                   2
+    cexit.o                      10
+    cmain.o                      30
+    cstartup_M.o                 28
+    data_init.o                  40
+    memchr.o                     22
+    memset.o                     20
+    packbits_init_single.o       62
+    strchr.o                     18
+    strlen.o                     14
+    strncpy_small.o              34
+    zero_init3.o                 60
+    -------------------------------------------------
+    Total:                      650
+
+shb_l.a: [14]
+    exit.o                       20
+    -------------------------------------------------
+    Total:                       20
+
+    Gaps                                            3
+    Linker created                        32    1'024
+-----------------------------------------------------
+    Grand Total:             15'786      327    2'457
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base    0x800'3d98          --   Gb  - Linker created -
+.iar.init_table$$Limit   0x800'3db8          --   Gb  - Linker created -
+?main                    0x800'3dd9         Code  Gb  cmain.o [13]
+AHBPrescTable            0x800'3dbc   0x10  Data  Gb  system_stm32l0xx.o [3]
+APBPrescTable            0x800'3e78    0x8  Data  Gb  system_stm32l0xx.o [3]
+App_OledBringup_Run      0x800'3591   0xb4  Code  Gb  oled_app_bringup.o [5]
+App_OledTextTask_Init    0x800'36a5   0x18  Code  Gb  oled_app_text_task.o [5]
+App_OledTextTask_Step    0x800'36bd   0x32  Code  Gb  oled_app_text_task.o [5]
+App_Oled_Init            0x800'3401   0x3c  Code  Gb  oled_app_core.o [5]
+App_Oled_IsReady         0x800'343d   0x16  Code  Gb  oled_app_core.o [5]
+ButtonAppTask_Init       0x800'3717   0x2a  Code  Gb  button_app_task.o [8]
+ButtonAppTask_Step       0x800'3741   0x30  Code  Gb  button_app_task.o [8]
+Button_Init              0x800'3a89   0x10  Code  Gb  button_drv.o [6]
+Button_Update            0x800'3a99   0x8a  Code  Gb  button_drv.o [6]
+CSTACK$$Base            0x2000'05a0          --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'09a0          --   Gb  - Linker created -
+Error_Handler            0x800'3281    0x4  Code  Gb  main.o [2]
+HAL_Delay                0x800'33d9   0x28  Code  Wk  stm32l0xx_hal.o [4]
+HAL_GPIO_Init            0x800'2729  0x19c  Code  Gb  stm32l0xx_hal_gpio.o [4]
+HAL_GPIO_ReadPin         0x800'28c9    0xc  Code  Gb  stm32l0xx_hal_gpio.o [4]
+HAL_GPIO_WritePin        0x800'28d5    0xc  Code  Gb  stm32l0xx_hal_gpio.o [4]
+HAL_GetTick              0x800'1f91    0xc  Code  Wk  stm32l0xx_hal.o [4]
+HAL_I2CEx_ConfigAnalogFilter
+                         0x800'32ad   0x3a  Code  Gb  stm32l0xx_hal_i2c_ex.o [4]
+HAL_I2CEx_ConfigDigitalFilter
+                         0x800'32e7   0x36  Code  Gb  stm32l0xx_hal_i2c_ex.o [4]
+HAL_I2C_GetError         0x800'2c41    0x4  Code  Gb  stm32l0xx_hal_i2c.o [4]
+HAL_I2C_Init             0x800'2909   0xb2  Code  Gb  stm32l0xx_hal_i2c.o [4]
+HAL_I2C_IsDeviceReady    0x800'2b35  0x102  Code  Gb  stm32l0xx_hal_i2c.o [4]
+HAL_I2C_Master_Transmit
+                         0x800'29bb  0x15c  Code  Gb  stm32l0xx_hal_i2c.o [4]
+HAL_I2C_MspInit          0x800'2657   0x58  Code  Gb  stm32l0xx_hal_msp.o [2]
+HAL_IncTick              0x800'3e59   0x10  Code  Wk  stm32l0xx_hal.o [4]
+HAL_Init                 0x800'3285   0x24  Code  Gb  stm32l0xx_hal.o [4]
+HAL_InitTick             0x800'1f4d   0x44  Code  Wk  stm32l0xx_hal.o [4]
+HAL_MspInit              0x800'2641   0x16  Code  Gb  stm32l0xx_hal_msp.o [2]
+HAL_NVIC_SetPriority     0x800'1fd7    0x8  Code  Gb  stm32l0xx_hal_cortex.o [4]
+HAL_RCCEx_PeriphCLKConfig
+                         0x800'2ec1  0x1c4  Code  Gb  stm32l0xx_hal_rcc_ex.o [4]
+HAL_RCC_ClockConfig      0x800'1cf1  0x18e  Code  Gb  stm32l0xx_hal_rcc.o [4]
+HAL_RCC_GetPCLK1Freq     0x800'1ef9    0xe  Code  Gb  stm32l0xx_hal_rcc.o [4]
+HAL_RCC_GetPCLK2Freq     0x800'1f11    0xc  Code  Gb  stm32l0xx_hal_rcc.o [4]
+HAL_RCC_GetSysClockFreq
+                         0x800'1e8d   0x6c  Code  Gb  stm32l0xx_hal_rcc.o [4]
+HAL_RCC_OscConfig        0x800'184d  0x48a  Code  Gb  stm32l0xx_hal_rcc.o [4]
+HAL_SYSTICK_Config       0x800'1fdf   0x28  Code  Gb  stm32l0xx_hal_cortex.o [4]
+HAL_UART_Init            0x800'2015   0x66  Code  Gb  stm32l0xx_hal_uart.o [4]
+HAL_UART_MspInit         0x800'26af   0x56  Code  Gb  stm32l0xx_hal_msp.o [2]
+HAL_UART_Transmit        0x800'2081   0xda  Code  Gb  stm32l0xx_hal_uart.o [4]
+HW_ERR                   0x800'3785    0xe  Code  Lc  oled_framebuf.o [5]
+HW_ERR                   0x800'3b25    0xe  Code  Lc  oled_ssd1309.o [10]
+HW_ERR                   0x800'34a5    0xe  Code  Lc  User_HAL_Drv.o [9]
+HW_ERR_INFO              0x800'3797    0x4  Code  Lc  oled_framebuf.o [5]
+HW_ERR_MOD               0x800'3793    0x4  Code  Lc  oled_framebuf.o [5]
+HardFault_Handler        0x800'3e6b    0x2  Code  Gb  stm32l0xx_it.o [2]
+Hw_DelayMs               0x800'3517    0x8  Code  Gb  User_HAL_Drv.o [9]
+Hw_GetTickMs             0x800'351f    0x8  Code  Gb  User_HAL_Drv.o [9]
+Hw_Gpio_ReadPin          0x800'3527    0x8  Code  Gb  User_HAL_Drv.o [9]
+Hw_I2C_IsDeviceReady     0x800'34b3   0x2e  Code  Gb  User_HAL_Drv.o [9]
+Hw_I2C_Master_Transmit   0x800'34e1   0x2e  Code  Gb  User_HAL_Drv.o [9]
+Hw_Log                   0x800'352f   0x18  Code  Gb  User_HAL_Drv.o [9]
+I2C_Flush_TXDR           0x800'2c45   0x1c  Code  Lc  stm32l0xx_hal_i2c.o [4]
+I2C_IsErrorOccurred      0x800'2d91  0x100  Code  Lc  stm32l0xx_hal_i2c.o [4]
+I2C_TransferConfig       0x800'2e91   0x26  Code  Lc  stm32l0xx_hal_i2c.o [4]
+I2C_WaitOnFlagUntilTimeout
+                         0x800'2c61   0x7c  Code  Lc  stm32l0xx_hal_i2c.o [4]
+I2C_WaitOnSTOPFlagUntilTimeout
+                         0x800'2d3d   0x54  Code  Lc  stm32l0xx_hal_i2c.o [4]
+I2C_WaitOnTXISFlagUntilTimeout
+                         0x800'2cdd   0x60  Code  Lc  stm32l0xx_hal_i2c.o [4]
+NMI_Handler              0x800'3e69    0x2  Code  Gb  stm32l0xx_it.o [2]
+Oled_AppUi_GetLine0      0x800'38e9    0x4  Code  Gb  oled_app_ui.o [8]
+Oled_AppUi_SetLine0      0x800'38d1   0x18  Code  Gb  oled_app_ui.o [8]
+Oled_Framebuf_Clear      0x800'3803   0x1c  Code  Gb  oled_framebuf.o [5]
+Oled_Framebuf_Flush      0x800'3853   0x7a  Code  Gb  oled_framebuf.o [5]
+Oled_Framebuf_InitMin    0x800'37e7   0x1c  Code  Gb  oled_framebuf.o [5]
+Oled_Framebuf_Probe7     0x800'37cb   0x1c  Code  Gb  oled_framebuf.o [5]
+Oled_Framebuf_SetByte    0x800'3841   0x12  Code  Gb  oled_framebuf.o [5]
+Oled_Framebuf_SetPixel   0x800'381f   0x22  Code  Gb  oled_framebuf.o [5]
+Oled_Ssd1309_InitMin     0x800'3be5   0x36  Code  Gb  oled_ssd1309.o [10]
+Oled_Ssd1309_InitMin::init_cmds
+                         0x800'3c20   0x18  Data  Lc  oled_ssd1309.o [10]
+Oled_Ssd1309_Probe7      0x800'3b33   0x18  Code  Gb  oled_ssd1309.o [10]
+Oled_Ssd1309_WriteCmd    0x800'3b4b   0x30  Code  Gb  oled_ssd1309.o [10]
+Oled_Ssd1309_WriteData   0x800'3b7b   0x6a  Code  Gb  oled_ssd1309.o [10]
+Oled_Text5x7_DrawString
+                         0x800'38f1   0xfe  Code  Gb  oled_text5x7.o [8]
+PLLMulTable              0x800'3dcc    0xc  Data  Gb  system_stm32l0xx.o [3]
+PendSV_Handler           0x800'3e6f    0x2  Code  Gb  stm32l0xx_it.o [2]
+Region$$Table$$Base      0x800'3d98          --   Gb  - Linker created -
+Region$$Table$$Limit     0x800'3db8          --   Gb  - Linker created -
+SVC_Handler              0x800'3e6d    0x2  Code  Gb  stm32l0xx_it.o [2]
+SysTick_Handler          0x800'3e71    0x8  Code  Gb  stm32l0xx_it.o [2]
+SystemClock_Config       0x800'31cb   0x90  Code  Gb  main.o [2]
+SystemCoreClock         0x2000'002c    0x4  Data  Gb  system_stm32l0xx.o [3]
+SystemInit               0x800'3db9    0x2  Code  Gb  system_stm32l0xx.o [3]
+UART_AdvFeatureConfig    0x800'2381   0xc8  Code  Gb  stm32l0xx_hal_uart.o [4]
+UART_CheckIdleState      0x800'2451   0xae  Code  Gb  stm32l0xx_hal_uart.o [4]
+UART_EndRxTransfer       0x800'25dd   0x5e  Code  Lc  stm32l0xx_hal_uart.o [4]
+UART_SetConfig           0x800'215b  0x206  Code  Gb  stm32l0xx_hal_uart.o [4]
+UART_WaitOnFlagUntilTimeout
+                         0x800'2511   0xa2  Code  Gb  stm32l0xx_hal_uart.o [4]
+User_Main_Init           0x800'3339   0x6a  Code  Gb  User_Main.o [7]
+User_Main_Run            0x800'33a9    0xe  Code  Gb  User_Main.o [7]
+_LitobFullNoMb           0x800'0ef5  0x124  Code  Lc  xprintffull_nomb.o [11]
+_Locale_lconv           0x2000'0030   0x38  Data  Lc  xlocale_c.o [11]
+_PrintfFullNoMb          0x800'00c1  0xe34  Code  Gb  xprintffull_nomb.o [11]
+_PutcharFullNoMb         0x800'1065   0x22  Code  Lc  xprintffull_nomb.o [11]
+_PutcharsFullNoMb        0x800'1087   0x36  Code  Lc  xprintffull_nomb.o [11]
+_SNProut                 0x800'3e2d   0x1c  Code  Gb  xsnprout.o [11]
+__NVIC_SetPriority       0x800'1f9d   0x3a  Code  Lc  stm32l0xx_hal_cortex.o [4]
+__aeabi_cdcmple          0x800'11f5         Code  Gb  DblCmpLe.o [12]
+__aeabi_cdrcmple         0x800'1227         Code  Gb  DblCmpGe.o [12]
+__aeabi_d2iz             0x800'12c9         Code  Gb  DblToI32.o [12]
+__aeabi_d2uiz            0x800'12ed         Code  Gb  DblToI32.o [12]
+__aeabi_ddiv             0x800'1557         Code  Gb  DblDiv.o [12]
+__aeabi_dmul             0x800'1619         Code  Gb  DblMul.o [12]
+__aeabi_dsub             0x800'140b         Code  Gb  DblAddSub.o [12]
+__aeabi_i2d              0x800'133d         Code  Gb  IxxToDbl.o [12]
+__aeabi_idiv0            0x800'1831         Code  Gb  IntDivZer.o [13]
+__aeabi_ldiv0            0x800'1835         Code  Gb  I64DivZer.o [13]
+__aeabi_memcpy           0x800'11b1         Code  Gb  ABImemcpy.o [13]
+__aeabi_memcpy4          0x800'117d         Code  Gb  ABImemcpy.o [13]
+__aeabi_memcpy8          0x800'117d         Code  Gb  ABImemcpy.o [13]
+__aeabi_ui2d             0x800'131d         Code  Gb  IxxToDbl.o [12]
+__aeabi_uldivmod         0x800'17a9         Code  Gb  I64DivMod.o [13]
+__cmain                  0x800'3dd9         Code  Gb  cmain.o [13]
+__exit                   0x800'1839   0x14  Code  Gb  exit.o [14]
+__iar_Fail_s             0x800'110d   0x22  Code  Gb  xfail_s.o [11]
+__iar_Memchr             0x800'1165         Code  Gb  memchr.o [13]
+__iar_Memcpy             0x800'11bd         Code  Gb  ABImemcpy.o [13]
+__iar_Strchr             0x800'10bd         Code  Gb  strchr.o [13]
+__iar_d2uiz              0x800'12f1         Code  Gb  DblToI32.o [12]
+__iar_data_init3         0x800'3d4d   0x28  Code  Gb  data_init.o [13]
+__iar_frexp              0x800'11d7         Code  Gb  frexp.o [12]
+__iar_frexp64            0x800'11cb         Code  Gb  frexp.o [12]
+__iar_frexpl             0x800'11d7         Code  Gb  frexp.o [12]
+__iar_ldexp64            0x800'1259         Code  Gb  ldexp.o [12]
+__iar_packbits_init_single3
+                         0x800'10cf   0x3e  Code  Gb  packbits_init_single.o [13]
+__iar_program_start      0x800'3e11         Code  Gb  cstartup_M.o [13]
+__iar_scalbln64          0x800'1259         Code  Gb  ldexp.o [12]
+__iar_scalbn64           0x800'1259         Code  Gb  ldexp.o [12]
+__iar_small_Memset4_word
+                         0x800'28fd         Code  Gb  ABImemset_small.o [13]
+__iar_small_Memset_word
+                         0x800'28fd         Code  Gb  ABImemset_small.o [13]
+__iar_small_idiv         0x800'14f9         Code  Gb  I32DivMod.o [13]
+__iar_small_idivmod      0x800'14f9         Code  Gb  I32DivMod.o [13]
+__iar_small_memset       0x800'28fd         Code  Gb  ABImemset_small.o [13]
+__iar_small_memset4      0x800'28fd         Code  Gb  ABImemset_small.o [13]
+__iar_small_memset8      0x800'28fd         Code  Gb  ABImemset_small.o [13]
+__iar_small_strncpy      0x800'3c39         Code  Gb  strncpy_small.o [13]
+__iar_small_uidiv        0x800'1521         Code  Gb  I32DivMod.o [13]
+__iar_small_uidivmod     0x800'1521         Code  Gb  I32DivMod.o [13]
+__iar_zero_init3         0x800'3d11   0x3c  Code  Gb  zero_init3.o [13]
+__low_level_init         0x800'3df7    0x4  Code  Gb  low_level_init.o [11]
+__vector_table           0x800'0000         Data  Gb  startup_stm32l073xx.o [1]
+_call_main               0x800'3de5         Code  Gb  cmain.o [13]
+_exit                    0x800'3e05         Code  Gb  cexit.o [13]
+abort                    0x800'1825    0xa  Code  Gb  abort.o [11]
+button_update_ui         0x800'36f5   0x22  Code  Lc  button_app_task.o [8]
+exit                     0x800'3dfb    0x8  Code  Gb  exit.o [11]
+font5x7_get::D_          0x800'3a78    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::E_          0x800'3a70    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::K_          0x800'3a80    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::L_          0x800'3a68    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::O_          0x800'3a60    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::S_          0x800'3a58    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::colon       0x800'3a00    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::eight_      0x800'3a48    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::five_       0x800'3a30    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::four_       0x800'3a28    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::nine_       0x800'3a50    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::one_        0x800'3a10    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::qmark       0x800'39f8    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::seven_      0x800'3a40    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::six_        0x800'3a38    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::space       0x800'39f0    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::three_      0x800'3a20    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::two_        0x800'3a18    0x8  Data  Lc  oled_text5x7.o [8]
+font5x7_get::zero_       0x800'3a08    0x8  Data  Lc  oled_text5x7.o [8]
+frexp                    0x800'11cb         Code  Gb  frexp.o [12]
+frexpl                   0x800'11cb         Code  Gb  frexp.o [12]
+hi2c1                   0x2000'04f4   0x54  Data  Gb  main.o [2]
+huart2                  0x2000'046c   0x88  Data  Gb  main.o [2]
+hw_i2c_cause_from_hal    0x800'3551   0x40  Code  Lc  User_HAL_Drv.o [9]
+i2c_cause_from_err       0x800'379b   0x20  Code  Lc  oled_framebuf.o [5]
+ldexp                    0x800'1259         Code  Gb  ldexp.o [12]
+ldexpl                   0x800'1259         Code  Gb  ldexp.o [12]
+localeconv               0x800'179d    0x4  Code  Gb  xlocale_c.o [11]
+main                     0x800'30b1  0x11a  Code  Gb  main.o [2]
+memchr                   0x800'1165         Code  Gb  memchr.o [13]
+memset                   0x800'2715   0x14  Code  Gb  memset.o [13]
+s_button                0x2000'0554   0x14  Data  Lc  button_app_task.o [8]
+s_framebuffer           0x2000'006c  0x400  Data  Lc  oled_framebuf.o [5]
+s_inited                0x2000'0548    0x1  Data  Lc  button_app_task.o [8]
+s_inited                0x2000'0594    0x1  Data  Lc  oled_app_core.o [5]
+s_inited                0x2000'0588    0x1  Data  Lc  oled_app_text_task.o [5]
+s_line0                 0x2000'0568   0x20  Data  Lc  button_app_task.o [8]
+s_line0                 0x2000'0000   0x20  Data  Lc  oled_app_ui.o [8]
+s_long_press_count      0x2000'0550    0x4  Data  Lc  button_app_task.o [8]
+s_next_update_tick      0x2000'058c    0x4  Data  Lc  oled_app_text_task.o [5]
+s_oled_addr7            0x2000'0068    0x1  Data  Lc  oled_ssd1309.o [10]
+s_short_press_count     0x2000'054c    0x4  Data  Lc  button_app_task.o [8]
+s_status                0x2000'0590    0x4  Data  Lc  oled_app_core.o [5]
+scalbln                  0x800'1259         Code  Gb  ldexp.o [12]
+scalblnl                 0x800'1259         Code  Gb  ldexp.o [12]
+scalbn                   0x800'1259         Code  Gb  ldexp.o [12]
+scalbnl                  0x800'1259         Code  Gb  ldexp.o [12]
+scale                    0x800'1019   0x44  Code  Lc  xprintffull_nomb.o [11]
+sec_hand                0x2000'0598    0x4  Data  Lc  xfail_s.o [11]
+snprintf                 0x800'3459   0x4c  Code  Gb  snprintf.o [11]
+strchr                   0x800'10bd         Code  Gb  strchr.o [13]
+strlen                   0x800'1155         Code  Gb  strlen.o [13]
+submod_and_cause_info    0x800'37bb   0x10  Code  Lc  oled_framebuf.o [5]
+uart_print               0x800'3649    0x8  Code  Lc  oled_app_bringup.o [5]
+uwTick                  0x2000'0024    0x4  Data  Gb  stm32l0xx_hal.o [4]
+uwTickFreq              0x2000'0020    0x1  Data  Gb  stm32l0xx_hal.o [4]
+uwTickPrio              0x2000'0028    0x4  Data  Gb  stm32l0xx_hal.o [4]
+
+
+[1] = C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Application\EWARM
+[2] = C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Application\User\Core
+[3] = C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\CMSIS
+[4] = C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\Drivers\STM32L0xx_HAL_Driver
+[5] = C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\USER\App
+[6] = C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\USER\Drive\button_drv
+[7] = C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User
+[8] = C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\App
+[9] = C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\Drive\User_HAL
+[10] = C:\Users\hansu\Documents\STM32_iar_Workspace\oled_ssd1309\EWARM\oled_ssd1309\Obj\User\Drive\oled_ssd1309
+[11] = dl6M_tlf.a
+[12] = m6M_tl.a
+[13] = rt6M_tl.a
+[14] = shb_l.a
+
+  15'786 bytes of readonly  code memory
+     327 bytes of readonly  data memory
+   2'457 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

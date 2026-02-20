@@ -1,0 +1,18 @@
+{
+  "workspace": {
+    "path": "c:\\Users\\hansu\\Desktop\\코드 분석\\IDDD_FW_FUNC__non_OS\\EWARM\\Project.eww"
+  },
+  "workspaces": {
+    "${workspaceFolder}\\EWARM\\Project.eww": {
+      "configs": {
+        "${workspaceFolder}\\EWARM\\oled_ssd1309.ewp": "oled_ssd1309"
+      },
+      "selected": {
+        "path": "${workspaceFolder}\\EWARM\\oled_ssd1309.ewp"
+      }
+    }
+  },
+  "workbench": {
+    "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0"
+  }
+}
