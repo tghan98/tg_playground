@@ -3,9 +3,10 @@
 #include "main.h"
 
 #include "oled_app_bringup.h"
-#include "oled_app_text_task.h"
 #include "oled_app_core.h"
 #include "button_app_task.h"
+#include "app_game.h"
+#include "oled_framebuf.h"
 #include "User_HAL_Drv.h"
 
 #include <stdio.h>
@@ -43,16 +44,27 @@ int32_t User_Main_Init(void)
   }
 
   App_OledBringup_Run();
-  App_OledTextTask_Init();
   ButtonAppTask_Init();
+  App_Game_Init();
 
   return 0;
 }
 
 int32_t User_Main_Run(void)
 {
-  App_OledTextTask_Step();
+  static uint32_t s_next_frame_tick = 0u;
+  uint32_t now = Hw_GetTickMs();
+
   ButtonAppTask_Step();
+  App_Game_HandleButtonEvent(ButtonAppTask_PopEvent());
+
+  if ((int32_t)(now - s_next_frame_tick) >= 0)
+  {
+    s_next_frame_tick = now + 33u;
+    App_Game_Update(33u, now);
+    App_Game_Render(now);
+    (void)Oled_Framebuf_Flush();
+  }
 
   return 0;
 }

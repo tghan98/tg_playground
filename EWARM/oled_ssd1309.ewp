@@ -1208,6 +1208,12 @@
         <name>$PROJ_DIR$\..\USER\App\button_app_task.c</name>
       </file>
       <file>
+        <name>$PROJ_DIR$\..\USER\App\app_game.c</name>
+      </file>
+      <file>
+        <name>$PROJ_DIR$\..\USER\App\gfx.c</name>
+      </file>
+      <file>
         <name>$PROJ_DIR$\..\USER\App\oled_app_bringup.c</name>
       </file>
       <file>

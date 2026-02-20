@@ -1,31 +1,13 @@
-/**
- * @file button_app_task.h
- * @brief 버튼 애플리케이션 태스크 - 주기적 버튼 상태 업데이트 및 OLED 표시
- */
-
 #ifndef BUTTON_APP_TASK_H
 #define BUTTON_APP_TASK_H
 
 #include <stdint.h>
+#include "button_drv.h"
 
-//=============================================================================
-// 초기화 함수
-//=============================================================================
+#define BUTTON_APP_POLL_MS 10u
 
-/**
- * @brief 버튼 애플리케이션 초기화
- * @note main에서 한 번만 호출
- */
 void ButtonAppTask_Init(void);
-
-//=============================================================================
-// 주기적 업데이트 함수
-//=============================================================================
-
-/**
- * @brief 버튼 상태 업데이트 (20ms마다 호출)
- * @note 메인 루프에서 주기적으로 호출해야 함
- */
 void ButtonAppTask_Step(void);
+ButtonEvent_t ButtonAppTask_PopEvent(void);
 
-#endif // BUTTON_APP_TASK_H
+#endif
